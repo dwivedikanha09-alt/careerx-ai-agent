@@ -1,0 +1,6 @@
+{
+  "name": "CareerX",
+  "description": "AI-powered resume intelligence, structured career diagnostics, skill gap analysis, and opportunity matching platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

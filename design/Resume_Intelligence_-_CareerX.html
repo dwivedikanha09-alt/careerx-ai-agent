@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CareerX — Resume Intelligence</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-fixed": "#00201c",
+            "error-container": "#93000a",
+            "on-tertiary-container": "#461f00",
+            "on-secondary": "#003731",
+            "on-tertiary": "#502400",
+            "error": "#ffb4ab",
+            "on-background": "#dde2f4",
+            "on-error-container": "#ffdad6",
+            "primary": "#adc6ff",
+            "inverse-surface": "#dde2f4",
+            "secondary-container": "#04b4a2",
+            "tertiary": "#ffb786",
+            "on-primary": "#002e6a",
+            "surface-container-low": "#151c28",
+            "on-surface": "#dde2f4",
+            "surface-bright": "#333947",
+            "on-primary-fixed": "#001a42",
+            "tertiary-fixed": "#ffdcc6",
+            "surface-dim": "#0d1320",
+            "surface-container": "#1a202c",
+            "surface-tint": "#adc6ff",
+            "secondary-fixed": "#71f8e4",
+            "on-error": "#690005",
+            "on-secondary-fixed-variant": "#005048",
+            "background": "#0d1320",
+            "surface": "#0d1320",
+            "inverse-primary": "#005ac2",
+            "secondary": "#4fdbc8",
+            "tertiary-container": "#df7412",
+            "surface-container-highest": "#2f3542",
+            "on-primary-container": "#00285d",
+            "on-primary-fixed-variant": "#004395",
+            "tertiary-fixed-dim": "#ffb786",
+            "on-tertiary-fixed": "#311400",
+            "primary-container": "#4d8eff",
+            "surface-container-lowest": "#080e1a",
+            "surface-variant": "#2f3542",
+            "primary-fixed": "#d8e2ff",
+            "outline-variant": "#424754",
+            "on-secondary-container": "#003f38",
+            "secondary-fixed-dim": "#4fdbc8",
+            "surface-container-high": "#242a37",
+            "outline": "#8c909f",
+            "on-tertiary-fixed-variant": "#723600",
+            "inverse-on-surface": "#2a303e",
+            "primary-fixed-dim": "#adc6ff",
+            "on-surface-variant": "#c2c6d6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xl": "2rem",
+            "margin": "1.5rem",
+            "gutter": "1.25rem"
+          },
+          "fontFamily": {
+            "display-lg": ["Inter"],
+            "body-sm": ["Inter"],
+            "body-lg": ["Inter"],
+            "label-sm": ["Inter"],
+            "headline-sm": ["Inter"],
+            "display-lg-mobile": ["Inter"],
+            "headline-lg": ["Inter"],
+            "headline-md": ["Inter"],
+            "body-md": ["Inter"],
+            "label-md": ["Inter"],
+            "label-lg": ["Inter"]
+          },
+          "fontSize": {
+            "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.025em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "headline-sm": ["16px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      font-size: 20px;
+      line-height: 1;
+    }
+    .glass-panel {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080e1a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2f3542;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #424754;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- Persistent Left Sidebar (SideNavBar) -->
+<aside class="hidden md:flex fixed left-0 top-0 h-screen w-60 border-r border-outline-variant dark:border-outline-variant bg-surface-container-lowest dark:bg-surface-container-lowest z-30">
+<div class="flex flex-col justify-between h-full w-full py-space-lg px-space-md">
+<!-- Top Brand & Navigation -->
+<div class="flex flex-col gap-space-lg">
+<!-- Brand Header -->
+<div class="flex items-center gap-3 px-2">
+<div aria-label="CareerX AI Opportunity Intelligence Agent logo" class="w-9 h-9 rounded-xl bg-primary-container/15 border border-primary/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" data-icon="neurology">neurology</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-md text-headline-md text-on-surface dark:text-on-surface tracking-tight">CareerX</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">AI Opportunity Intelligence</span>
+</div>
+</div>
+<!-- Navigation Links -->
+<nav aria-label="Primary Navigation" class="flex flex-col gap-1">
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg pl-3 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<a aria-current="page" class="flex items-center gap-3 py-2.5 rounded-r-lg text-primary dark:text-primary font-label-lg text-label-lg border-l-2 border-primary dark:border-primary pl-3 bg-primary/5 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="description" data-weight="fill" style="font-variation-settings: 'FILL' 1;">description</span>
+<span>Resume Intelligence</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg pl-3 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="travel_explore">travel_explore</span>
+<span>Opportunity Finder</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg pl-3 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="domain">domain</span>
+<span>Company Intelligence</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg pl-3 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span>Skill Gap Analysis</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg pl-3 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="route">route</span>
+<span>Career Roadmap</span>
+</a>
+<a class="flex items-center gap-3 py-2.5 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg pl-3 hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="smart_toy">smart_toy</span>
+<span>AI Career Assistant</span>
+</a>
+</nav>
+</div>
+<!-- Footer User Profile -->
+<div class="pt-space-md border-t border-outline-variant/40">
+<a class="flex items-center justify-between py-2 px-3 rounded-lg text-on-surface-variant dark:text-on-surface-variant font-label-lg text-label-lg hover:text-on-surface dark:hover:text-on-surface hover:bg-surface-container-high dark:hover:bg-surface-container-high transition-colors duration-150" href="#">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="account_circle">account_circle</span>
+<span>Alex Morgan</span>
+</div>
+<span class="material-symbols-outlined text-outline" data-icon="more_vert">more_vert</span>
+</a>
+</div>
+</div>
+</aside>
+<!-- Main Workspace Container -->
+<div class="md:pl-60 min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-20 bg-surface dark:bg-surface flex justify-between items-center w-full h-16 px-margin">
+<div class="flex items-center gap-3">
+<!-- Mobile Menu Button -->
+<button aria-label="Open navigation" class="md:hidden p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-150" id="mobile-menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<span class="font-headline-md text-headline-md text-on-surface dark:text-on-surface font-bold tracking-tight">Dashboard</span>
+<span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary/15 text-secondary border border-secondary/30 font-label-sm text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span>
+          Groq GPT-OSS-20B Active
+        </span>
+</div>
+<!-- Right Search & Actions -->
+<div class="flex items-center gap-3">
+<div class="hidden sm:flex items-center bg-surface-container-lowest border border-outline-variant/40 rounded-lg px-3 py-1.5 w-64 focus-within:border-primary transition-colors">
+<span class="material-symbols-outlined text-outline mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none p-0 w-full text-body-md font-body-md text-on-surface placeholder-outline focus:ring-0" placeholder="Search skills, roles, or insights..." type="text"/>
+</div>
+<button aria-label="Notifications" class="p-2 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors duration-150 relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-1.5 right-1.5 w-2 h-2 rounded-full bg-primary-container"></span>
+</button>
+<button aria-label="Quick AI Action" class="p-2 rounded-lg text-secondary hover:bg-secondary/10 transition-colors duration-150">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-high border border-outline-variant/60 flex items-center justify-center overflow-hidden" title="User profile avatar">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 px-space-md md:px-margin pb-space-xl pt-space-sm max-w-[1440px] w-full mx-auto">
+<!-- Page Title & Engine Metadata Header -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-space-lg">
+<div>
+<div class="flex items-center gap-2.5 mb-1">
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Resume Intelligence</h1>
+<span class="px-2 py-0.5 rounded-lg bg-primary-container/15 text-primary border border-primary/30 font-label-sm text-label-sm">
+              LangChain Pydantic Parser
+            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Upload your resume for deterministic structured extraction, ATS diagnostics, and AI-driven impact optimization.
+          </p>
+</div>
+<div class="flex items-center gap-3">
+<button class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-surface-container-high border border-outline-variant/50 text-on-surface font-label-lg text-label-lg hover:border-primary/50 transition-colors active:scale-95 duration-150" id="toggle-json-btn">
+<span class="material-symbols-outlined text-secondary" data-icon="data_object">data_object</span>
+<span>View Pydantic JSON</span>
+</button>
+<button class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary-container text-on-primary-container font-label-lg text-label-lg hover:bg-primary transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+<span>Re-Analyze Resume</span>
+</button>
+</div>
+</div>
+<!-- 12-Column Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- 1) Clean PDF/DOCX Resume Upload Dropzone (5 cols) -->
+<section class="lg:col-span-5 bg-surface-container-low border border-outline-variant/30 rounded-xl p-5 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="upload_file">upload_file</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Resume Upload</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">PDF / DOCX • Max 10MB</span>
+</div>
+<!-- Interactive Dropzone -->
+<label class="group cursor-pointer flex flex-col items-center justify-center text-center border border-dashed border-outline-variant hover:border-primary rounded-xl bg-surface-container-lowest/70 hover:bg-surface-container-high/40 p-6 transition-all duration-150" for="resume-file-input" id="dropzone">
+<input accept=".pdf,.docx" class="hidden" id="resume-file-input" type="file"/>
+<div class="w-12 h-12 rounded-full bg-primary-container/15 border border-primary/30 flex items-center justify-center mb-3 group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="cloud_upload">cloud_upload</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface mb-1">
+                Drop your resume here, or <span class="text-primary underline underline-offset-4">browse files</span>
+</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Supports structured text extraction via PyPDF2 &amp; python-docx
+              </p>
+</label>
+</div>
+<!-- Active Uploaded File Status -->
+<div class="mt-4 p-3.5 rounded-xl bg-surface-container border border-outline-variant/30 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-9 h-9 rounded-lg bg-secondary/15 border border-secondary/30 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-secondary" data-icon="task">task</span>
+</div>
+<div class="min-w-0">
+<p class="font-label-lg text-label-lg text-on-surface truncate" id="uploaded-filename">Alex_Morgan_Senior_ML_Engineer_2025.pdf</p>
+<p class="font-body-sm text-body-sm text-secondary flex items-center gap-1.5">
+<span>Parsed in 1.4s</span>
+<span>•</span>
+<span>248 KB</span>
+</p>
+</div>
+</div>
+<button class="p-1.5 rounded-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" title="Remove file">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+</section>
+<!-- 2) AI Resume Score & Diagnostics Card (7 cols) -->
+<section class="lg:col-span-7 bg-surface-container-low border border-outline-variant/30 rounded-xl p-5 flex flex-col justify-between">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="verified">verified</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">AI Resume Score &amp; Diagnostics</h2>
+</div>
+<span class="px-2.5 py-1 rounded-full bg-secondary/15 text-secondary border border-secondary/30 font-label-sm text-label-sm">
+              Top 12% Benchmark
+            </span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+<!-- Overall Score Gauge -->
+<div class="md:col-span-4 flex flex-col items-center justify-center p-4 rounded-xl bg-surface-container-lowest/60 border border-outline-variant/20">
+<div class="relative w-28 h-28 flex items-center justify-center">
+<svg class="w-full h-full -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-high" cx="50" cy="50" fill="transparent" r="42" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-secondary" cx="50" cy="50" fill="transparent" r="42" stroke="currentColor" stroke-dasharray="263.89" stroke-dashoffset="31.6" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-display-lg text-display-lg text-on-surface leading-none">88</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">/ 100</span>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface mt-2">Overall Readiness</span>
+<span class="font-body-sm text-body-sm text-secondary">Strong Match Potential</span>
+</div>
+<!-- 3 Diagnostic Sub-Scores -->
+<div class="md:col-span-8 flex flex-col gap-4">
+<!-- Impact -->
+<div class="p-3 rounded-xl bg-surface-container border border-outline-variant/20">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+<span class="font-label-lg text-label-lg text-on-surface">Impact</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">84%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 84%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Strong quantified outcomes in recent roles; 2 older bullets lack metrics.</p>
+</div>
+<!-- Clarity -->
+<div class="p-3 rounded-xl bg-surface-container border border-outline-variant/20">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="visibility">visibility</span>
+<span class="font-label-lg text-label-lg text-on-surface">Clarity</span>
+</div>
+<span class="font-label-lg text-label-lg text-secondary">92%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 92%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Crisp hierarchy, concise bullet length, and clean section delineation.</p>
+</div>
+<!-- ATS Compatibility -->
+<div class="p-3 rounded-xl bg-surface-container border border-outline-variant/20">
+<div class="flex items-center justify-between mb-1.5">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="fact_check">fact_check</span>
+<span class="font-label-lg text-label-lg text-on-surface">ATS Compatibility</span>
+</div>
+<span class="font-label-lg text-label-lg text-primary">89%</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 89%;"></div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1.5">Standard headings detected; 100% machine-readable text layer.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3) Structured Parsed Resume Sections (8 cols) -->
+<section class="lg:col-span-8 bg-surface-container-low border border-outline-variant/30 rounded-xl p-5 flex flex-col gap-5">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="schema">schema</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Structured Parsed Resume Sections</h2>
+</div>
+<!-- Section Filter Tabs -->
+<div class="flex flex-wrap items-center gap-1.5 bg-surface-container-lowest p-1 rounded-lg border border-outline-variant/30">
+<button class="section-tab px-3 py-1 rounded-lg font-label-md text-label-md bg-primary-container text-on-primary-container transition-colors" data-tab="all">All</button>
+<button class="section-tab px-3 py-1 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-tab="skills">Technical Skills</button>
+<button class="section-tab px-3 py-1 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-tab="experience">Experience</button>
+<button class="section-tab px-3 py-1 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-tab="projects">Projects</button>
+<button class="section-tab px-3 py-1 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface transition-colors" data-tab="education">Education &amp; Certs</button>
+</div>
+</div>
+<!-- Technical Skills -->
+<div class="parsed-section" data-section="skills">
+<div class="p-4 rounded-xl bg-surface-container border border-outline-variant/25">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="code">code</span>
+                  Technical Skills
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">18 Extracted Entities</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded-lg bg-primary-container/15 text-primary border border-primary/30 font-label-md text-label-md">Python</span>
+<span class="px-2.5 py-1 rounded-lg bg-primary-container/15 text-primary border border-primary/30 font-label-md text-label-md">LangChain</span>
+<span class="px-2.5 py-1 rounded-lg bg-primary-container/15 text-primary border border-primary/30 font-label-md text-label-md">PyTorch</span>
+<span class="px-2.5 py-1 rounded-lg bg-secondary/15 text-secondary border border-secondary/30 font-label-md text-label-md">Pydantic</span>
+<span class="px-2.5 py-1 rounded-lg bg-secondary/15 text-secondary border border-secondary/30 font-label-md text-label-md">Groq LPU Inference</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface border border-outline-variant/40 font-label-md text-label-md">FastAPI</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface border border-outline-variant/40 font-label-md text-label-md">Streamlit</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface border border-outline-variant/40 font-label-md text-label-md">PostgreSQL / pgvector</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface border border-outline-variant/40 font-label-md text-label-md">Docker &amp; Kubernetes</span>
+<span class="px-2.5 py-1 rounded-lg bg-surface-container-high text-on-surface border border-outline-variant/40 font-label-md text-label-md">AWS SageMaker</span>
+</div>
+</div>
+</div>
+<!-- Experience -->
+<div class="parsed-section flex flex-col gap-3" data-section="experience">
+<div class="p-4 rounded-xl bg-surface-container border border-outline-variant/25">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="work">work</span>
+                  Experience
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Roles Parsed</span>
+</div>
+<div class="space-y-4">
+<div class="pb-4 border-b border-outline-variant/20">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Senior Machine Learning Engineer</h3>
+<p class="font-body-sm text-body-sm text-primary">NexusAI Systems • San Francisco, CA</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">2022 – Present</span>
+</div>
+<ul class="list-disc list-inside space-y-1 font-body-md text-body-md text-on-surface-variant">
+<li>Architected a multi-agent RAG pipeline using LangChain and pgvector, reducing enterprise query latency by 42%.</li>
+<li>Deployed quantized 20B-parameter LLM microservices on Groq LPU, achieving 310 tokens/sec throughput.</li>
+</ul>
+</div>
+<div>
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Data Scientist</h3>
+<p class="font-body-sm text-body-sm text-primary">FinPulse Analytics • New York, NY</p>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">2020 – 2022</span>
+</div>
+<ul class="list-disc list-inside space-y-1 font-body-md text-body-md text-on-surface-variant">
+<li>Built automated credit-risk scoring models in PyTorch, improving AUC-ROC by 6.4% across 1.2M accounts.</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- Projects -->
+<div class="parsed-section" data-section="projects">
+<div class="p-4 rounded-xl bg-surface-container border border-outline-variant/25">
+<div class="flex items-center justify-between mb-3">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="rocket_launch">rocket_launch</span>
+                  Projects
+                </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Projects Parsed</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+<div class="p-3.5 rounded-lg bg-surface-container-lowest/70 border border-outline-variant/20">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">CareerX Opportunity Agent</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">
+                    Autonomous career intelligence agent using Pydantic structured outputs and real-time market matching.
+                  </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">LangChain</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm">Streamlit</span>
+</div>
+</div>
+<div class="p-3.5 rounded-lg bg-surface-container-lowest/70 border border-outline-variant/20">
+<h4 class="font-label-lg text-label-lg text-on-surface mb-1">DocuParse Schema Engine</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-2">
+                    Zero-shot PDF/DOCX extractor converting unstructured financial filings into validated JSON.
+                  </p>
+<div class="flex flex-wrap gap-1.5">
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm">Pydantic</span>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm">FastAPI</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Education & Certifications -->
+<div class="parsed-section grid grid-cols-1 md:grid-cols-2 gap-3" data-section="education">
+<div class="p-4 rounded-xl bg-surface-container border border-outline-variant/25">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
+                Education
+              </span>
+<h4 class="font-headline-sm text-headline-sm text-on-surface">M.S. in Computer Science</h4>
+<p class="font-body-sm text-body-sm text-primary">Georgia Institute of Technology</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">2018 – 2020 • GPA: 3.92 / 4.00</p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container border border-outline-variant/25">
+<span class="font-label-lg text-label-lg text-on-surface flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-secondary" data-icon="workspace_premium">workspace_premium</span>
+                Certifications
+              </span>
+<ul class="space-y-2">
+<li class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface">AWS Certified Machine Learning – Specialty</span>
+<span class="text-secondary font-label-sm text-label-sm">2024</span>
+</li>
+<li class="flex items-center justify-between text-body-sm font-body-sm">
+<span class="text-on-surface">DeepLearning.AI Generative AI with LLMs</span>
+<span class="text-secondary font-label-sm text-label-sm">2023</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- 4) AI Strengths, Weaknesses & Actionable Improvement Suggestions (4 cols) -->
+<aside class="lg:col-span-4 bg-surface-container-low border border-outline-variant/30 rounded-xl p-5 flex flex-col gap-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="psychology">psychology</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">AI Diagnostics &amp; Actions</h2>
+</div>
+</div>
+<!-- Strengths -->
+<div class="p-4 rounded-xl bg-secondary/5 border border-secondary/25">
+<h3 class="font-label-lg text-label-lg text-secondary flex items-center gap-2 mb-2.5">
+<span class="material-symbols-outlined" data-icon="check_circle">check_circle</span>
+              Key Strengths
+            </h3>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1.5 shrink-0"></span>
+<span>High-demand LLM &amp; Agentic AI stack (LangChain, Groq, Pydantic) clearly highlighted.</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary mt-1.5 shrink-0"></span>
+<span>Strong quantitative latency &amp; throughput metrics in current Senior ML role.</span>
+</li>
+</ul>
+</div>
+<!-- Weaknesses -->
+<div class="p-4 rounded-xl bg-tertiary-container/10 border border-tertiary/30">
+<h3 class="font-label-lg text-label-lg text-tertiary flex items-center gap-2 mb-2.5">
+<span class="material-symbols-outlined" data-icon="warning">warning</span>
+              Detected Weaknesses
+            </h3>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface">
+<li class="flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mt-1.5 shrink-0"></span>
+<span>Missing explicit MLOps CI/CD &amp; observability keywords (e.g., LangSmith, MLflow).</span>
+</li>
+<li class="flex items-start gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary mt-1.5 shrink-0"></span>
+<span>Summary section is absent—ATS systems favor a 2-line executive hook.</span>
+</li>
+</ul>
+</div>
+<!-- Actionable Improvement Suggestions -->
+<div class="flex flex-col gap-3">
+<h3 class="font-label-lg text-label-lg text-on-surface flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="tips_and_updates">tips_and_updates</span>
+              Actionable Improvements
+            </h3>
+<div class="p-3.5 rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-2.5">
+<div class="flex items-start justify-between gap-2">
+<p class="font-body-sm text-body-sm text-on-surface">
+                  Add <span class="text-primary font-label-md">LangSmith</span> &amp; <span class="text-primary font-label-md">Prometheus</span> to Technical Skills to boost Principal AI Engineer match by +7%.
+                </p>
+</div>
+<button class="apply-suggestion-btn self-start inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container/15 text-primary border border-primary/30 font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="auto_fix_high">auto_fix_high</span>
+<span>Apply Suggestion</span>
+</button>
+</div>
+<div class="p-3.5 rounded-xl bg-surface-container border border-outline-variant/30 flex flex-col gap-2.5">
+<p class="font-body-sm text-body-sm text-on-surface">
+                Quantify the <span class="text-secondary font-label-md">FinPulse Analytics</span> bullet with business revenue or risk-reduction dollar impact.
+              </p>
+<button class="apply-suggestion-btn self-start inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary-container/15 text-primary border border-primary/30 font-label-md text-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors active:scale-95">
+<span class="material-symbols-outlined" data-icon="auto_fix_high">auto_fix_high</span>
+<span>Rewrite with AI</span>
+</button>
+</div>
+</div>
+</aside>
+</div>
+<!-- Collapsible Raw Pydantic JSON Drawer -->
+<div class="hidden mt-gutter bg-surface-container-lowest border border-outline-variant/40 rounded-xl p-5" id="json-drawer">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="terminal">terminal</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">LangChain Pydantic Structured Output (ResumeSchema)</span>
+</div>
+<button class="text-on-surface-variant hover:text-on-surface p-1 rounded-lg" id="close-json-btn">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<pre class="font-body-sm text-body-sm text-secondary overflow-x-auto p-4 rounded-lg bg-surface-container border border-outline-variant/20">{
+  "candidate_name": "Alex Morgan",
+  "overall_score": 88,
+  "diagnostics": { "impact": 84, "clarity": 92, "ats_compatibility": 89 },
+  "technical_skills": ["Python", "LangChain", "PyTorch", "Pydantic", "Groq LPU Inference", "FastAPI", "Streamlit"],
+  "experience_count": 2,
+  "projects_count": 2,
+  "education": [{ "degree": "M.S. in Computer Science", "institution": "Georgia Institute of Technology", "gpa": 3.92 }],
+  "certifications": ["AWS Certified Machine Learning – Specialty", "DeepLearning.AI Generative AI with LLMs"]
+}</pre>
+</div>
+</main>
+</div>
+<script>
+    // Section Tab Filtering
+    const tabs = document.querySelectorAll('.section-tab');
+    const sections = document.querySelectorAll('.parsed-section');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.getAttribute('data-tab');
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary-container');
+          t.classList.add('text-on-surface-variant');
+        });
+        tab.classList.add('bg-primary-container', 'text-on-primary-container');
+        tab.classList.remove('text-on-surface-variant');
+
+        sections.forEach(sec => {
+          if (target === 'all' || sec.getAttribute('data-section') === target) {
+            sec.classList.remove('hidden');
+          } else {
+            sec.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Toggle Pydantic JSON Drawer
+    const toggleJsonBtn = document.getElementById('toggle-json-btn');
+    const closeJsonBtn = document.getElementById('close-json-btn');
+    const jsonDrawer = document.getElementById('json-drawer');
+
+    toggleJsonBtn.addEventListener('click', () => {
+      jsonDrawer.classList.toggle('hidden');
+      if (!jsonDrawer.classList.contains('hidden')) {
+        jsonDrawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    });
+
+    closeJsonBtn.addEventListener('click', () => {
+      jsonDrawer.classList.add('hidden');
+    });
+
+    // Interactive Apply Suggestion Buttons
+    document.querySelectorAll('.apply-suggestion-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.innerHTML = '<span class="material-symbols-outlined" data-icon="check">check</span><span>Applied to Draft</span>';
+        btn.classList.remove('bg-primary-container/15', 'text-primary', 'border-primary/30');
+        btn.classList.add('bg-secondary/15', 'text-secondary', 'border-secondary/30');
+      });
+    });
+
+    // File Input Display Update
+    const fileInput = document.getElementById('resume-file-input');
+    const filenameDisplay = document.getElementById('uploaded-filename');
+    fileInput.addEventListener('change', (e) => {
+      if (e.target.files.length > 0) {
+        filenameDisplay.textContent = e.target.files[0].name;
+      }
+    });
+  </script>
+</body></html>
